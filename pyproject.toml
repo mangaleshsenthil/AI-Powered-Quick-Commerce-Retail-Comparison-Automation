@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "quick-commerce-crawl4ai"
+version = "0.1.0"
+description = "Automation scaffold for crawling quick commerce retailers and capturing current product prices."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "crawl4ai>=0.5.0",
+  "fastapi>=0.115.0",
+  "httpx>=0.27.0",
+  "pydantic>=2.7",
+  "pydantic-settings>=2.4.0",
+  "python-dotenv>=1.0.1",
+  "sqlalchemy>=2.0.32",
+  "uvicorn[standard]>=0.30.0",
+]
+
+[project.scripts]
+quick-commerce-crawl = "src.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "."}
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["src*"]

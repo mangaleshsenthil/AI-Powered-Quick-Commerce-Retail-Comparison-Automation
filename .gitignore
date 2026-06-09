@@ -1,0 +1,15 @@
+.python_packages/
+frontend/node_modules/
+frontend/.next/
+__pycache__/
+*.pyc
+.venv/
+.venv311/
+.env
+backend.log
+backend.err.log
+data/*.sqlite3
+data_stored/
+*.egg-info/
+bb_debug.txt
+blinkit_test.txt
